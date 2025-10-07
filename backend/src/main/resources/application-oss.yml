@@ -1,0 +1,13 @@
+aliyun:
+  oss:
+    endpoint: your-endpoint # 例如：oss-cn-beijing.aliyuncs.com
+    accessKeyId: your-access-key-id
+    accessKeySecret: your-access-key-secret
+    bucketName: your-bucket-name
+    bucketDomain: https://your-bucket-name.oss-cn-beijing.aliyuncs.com # 根据实际地址修改
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB

@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/myblog?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: aini123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+  redis:
+    host: localhost
+    port: 6379
+
+aliyun:
+  oss:
+    endpoint: your-endpoint.aliyuncs.com
+    accessKeyId: your-access-key-id
+    accessKeySecret: your-access-key-secret
+    bucketName: your-bucket-name
+
+jwt:
+  secret: 0jYOoKl1oyLXTQAD/c2QCZh0kuf98Vta3MdJyVxAHAe+DmRqkY578+6+XSuXXM9cGMweilU3tKQUIAYpPAr9zw==
+  expiration: 86400000 # 24小时
